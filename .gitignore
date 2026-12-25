@@ -1,0 +1,82 @@
+# ==============================================================================
+# Rust / Cargo
+# ==============================================================================
+/target/
+**/target/
+**/*.rs.bk
+*.pdb
+
+# ==============================================================================
+# Flutter / Dart / Android / Desktop
+# ==============================================================================
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.ipr
+*.iws
+
+# Android
+clients/flutter/android/.gradle/
+clients/flutter/android/local.properties
+clients/flutter/android/key.properties
+clients/flutter/android/**/GeneratedPluginRegistrant.java
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# Linux & Windows Flutter ephemeral build files
+clients/flutter/linux/flutter/ephemeral/
+clients/flutter/windows/flutter/ephemeral/
+
+# Generated FFI binaries / caches
+*.so
+*.dll
+*.dylib
+*.a
+
+# ==============================================================================
+# Local Databases, Blobs, Secrets & Runtime Data
+# ==============================================================================
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+data/
+blobs/
+*.pem
+*.key
+*.crt
+
+# ==============================================================================
+# IDEs & Editors
+# ==============================================================================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# OS Artifacts
+# ==============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini

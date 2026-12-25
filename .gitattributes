@@ -1,0 +1,42 @@
+# Normalize line endings across Windows and Linux contributors
+* text=auto eol=lf
+
+# Explicitly text source & config files
+*.rs text eol=lf
+*.toml text eol=lf
+*.dart text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.sql text eol=lf
+*.sh text eol=lf
+*.kts text eol=lf
+*.gradle text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+Dockerfile text eol=lf
+.editorconfig text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Windows scripts keep CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.svg text eol=lf
+*.opus binary
+*.ogg binary
+*.mp4 binary
+*.webm binary
+*.ttf binary
+*.otf binary
+*.woff2 binary
